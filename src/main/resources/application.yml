@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: carepawsapi
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/carepaws_management
+    username: admin
+    password: password123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
